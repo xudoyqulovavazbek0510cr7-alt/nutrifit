@@ -1,0 +1,19 @@
+# Maxfiy kalitlar
+.env
+.env.*
+!.env.example
+
+# Bog'liqliklar
+node_modules/
+server/node_modules/
+
+# Vaqtinchalik va keraksiz fayllar
+temp_script_*.js
+*.log
+npm-debug.log*
+
+# Editor va tizim fayllari
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
