@@ -91,11 +91,11 @@
             transition: all 0.22s cubic-bezier(0.22, 1, 0.36, 1);
         }
         .sidebar-nav-item .nav-icon-box {
-            width: 1.75rem;
-            height: 1.75rem;
-            border-radius: 0.55rem;
+            width: 1.85rem;
+            height: 1.85rem;
+            border-radius: 0.6rem;
             background: rgba(255, 255, 255, 0.06);
-            border: 1px solid rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.08);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -116,7 +116,7 @@
         .sidebar-nav-item.sidebar-active::before {
             content: '';
             position: absolute;
-            left: -0.625rem;
+            left: -0.75rem;
             top: 50%;
             transform: translateY(-50%);
             width: 3.5px;
@@ -365,7 +365,7 @@
 
     <!-- CHAP SIDEBAR (Desktop Menyu) -->
     <aside
-        class="w-[262px] bg-gradient-to-b from-[#0f0622] via-[#140a2c] to-[#0b0419] text-white flex flex-col justify-between hidden md:flex shrink-0 shadow-[4px_0_32px_rgba(15,6,34,0.35)] border-r border-white/[0.08] z-40 relative select-none overflow-hidden">
+        class="w-[268px] bg-gradient-to-b from-[#0f0622] via-[#140a2c] to-[#0b0419] text-white flex flex-col justify-between hidden md:flex shrink-0 shadow-[4px_0_32px_rgba(15,6,34,0.35)] border-r border-white/[0.08] z-40 relative select-none overflow-hidden">
         <!-- Ambient sidebar glows -->
         <div
             class="absolute -top-12 -left-12 w-56 h-56 bg-purple-600/20 rounded-full blur-3xl pointer-events-none">
@@ -395,19 +395,19 @@
             </div>
 
             <!-- Menyu Havolalari -->
-            <nav class="px-2.5 py-2.5 flex-1 space-y-2.5">
+            <nav class="px-3 py-3 flex-1 space-y-3.5">
                 <!-- Guruh 1: Asosiy -->
-                <div class="space-y-0.5">
-                    <div class="px-2.5 pb-1 text-[9px] font-bold uppercase tracking-[0.16em] text-purple-300/45">Asosiy</div>
+                <div class="space-y-1.5">
+                    <div class="px-2.5 pb-0.5 text-[9.5px] font-bold uppercase tracking-[0.16em] text-purple-300/50">Asosiy</div>
 
                     <a href="#" onclick="switchTab('home')" id="nav-home"
-                        class="sidebar-nav-item sidebar-active group flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-white font-semibold">
+                        class="sidebar-nav-item sidebar-active group flex items-center gap-3 px-3 py-2 rounded-xl text-white font-semibold">
                         <span class="nav-icon-box">🏠</span>
                         <span class="text-[13px] whitespace-nowrap truncate">Bosh sahifa</span>
                     </a>
 
                     <a href="#" onclick="switchTab('recipes')" id="nav-recipes"
-                        class="sidebar-nav-item group flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
+                        class="sidebar-nav-item group flex items-center gap-3 px-3 py-2 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
                         <span class="nav-icon-box">🥗</span>
                         <span class="text-[13px] whitespace-nowrap truncate">Retseptlar & Tahlil</span>
                         <span
@@ -415,7 +415,7 @@
                     </a>
 
                     <a href="#" onclick="switchTab('scanner')" id="nav-scanner"
-                        class="sidebar-nav-item group flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
+                        class="sidebar-nav-item group flex items-center gap-3 px-3 py-2 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
                         <span class="nav-icon-box">📸</span>
                         <span class="text-[13px] whitespace-nowrap truncate">AI Taom Skanneri</span>
                         <span
@@ -423,24 +423,24 @@
                     </a>
 
                     <a href="#" onclick="switchTab('map')" id="nav-map"
-                        class="sidebar-nav-item group flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
+                        class="sidebar-nav-item group flex items-center gap-3 px-3 py-2 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
                         <span class="nav-icon-box">🗺️</span>
                         <span class="text-[13px] whitespace-nowrap truncate">Xarita & Restoranlar</span>
                     </a>
                 </div>
 
                 <!-- Guruh 2: Shaxsiy -->
-                <div class="space-y-0.5">
-                    <div class="px-2.5 pb-1 text-[9px] font-bold uppercase tracking-[0.16em] text-purple-300/45">Shaxsiy</div>
+                <div class="space-y-1.5 pt-2.5 border-t border-white/[0.06]">
+                    <div class="px-2.5 pb-0.5 text-[9.5px] font-bold uppercase tracking-[0.16em] text-purple-300/50">Shaxsiy</div>
 
                     <a href="#" onclick="switchTab('tracker')" id="nav-tracker"
-                        class="sidebar-nav-item group flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
+                        class="sidebar-nav-item group flex items-center gap-3 px-3 py-2 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
                         <span class="nav-icon-box">📊</span>
                         <span id="sidebar-tracker-title" class="text-[13px] whitespace-nowrap truncate">Ratsion Kuzatuvi</span>
                     </a>
 
                     <a href="#" onclick="switchTab('companion')" id="nav-companion"
-                        class="sidebar-nav-item group flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
+                        class="sidebar-nav-item group flex items-center gap-3 px-3 py-2 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
                         <span class="nav-icon-box">🧑‍🤝‍🧑</span>
                         <span class="text-[13px] whitespace-nowrap truncate">Mening Hamrohim</span>
                         <span
@@ -451,11 +451,11 @@
                 </div>
 
                 <!-- Guruh 3: Hamjamiyat & Moliya -->
-                <div class="space-y-0.5">
-                    <div class="px-2.5 pb-1 text-[9px] font-bold uppercase tracking-[0.16em] text-purple-300/45">Hamjamiyat</div>
+                <div class="space-y-1.5 pt-2.5 border-t border-white/[0.06]">
+                    <div class="px-2.5 pb-0.5 text-[9.5px] font-bold uppercase tracking-[0.16em] text-purple-300/50">Hamjamiyat</div>
 
                     <a href="#" onclick="switchTab('events')" id="nav-events"
-                        class="sidebar-nav-item group flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
+                        class="sidebar-nav-item group flex items-center gap-3 px-3 py-2 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
                         <span class="nav-icon-box">🏆</span>
                         <span class="text-[13px] whitespace-nowrap truncate">Events & Turnirlar</span>
                         <span
@@ -463,7 +463,7 @@
                     </a>
 
                     <a href="#" onclick="switchTab('budget')" id="nav-budget"
-                        class="sidebar-nav-item group flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
+                        class="sidebar-nav-item group flex items-center gap-3 px-3 py-2 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
                         <span class="nav-icon-box">💰</span>
                         <span class="text-[13px] whitespace-nowrap truncate">Byudjet & Hisobotlar</span>
                         <span
@@ -471,7 +471,7 @@
                     </a>
 
                     <a href="#" onclick="switchTab('contact')" id="nav-contact"
-                        class="sidebar-nav-item group flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
+                        class="sidebar-nav-item group flex items-center gap-3 px-3 py-2 rounded-xl text-purple-200/85 hover:text-white hover:bg-white/[0.07] font-medium">
                         <span class="nav-icon-box">💬</span>
                         <span class="text-[13px] whitespace-nowrap truncate">Aloqa & Yordam</span>
                     </a>
@@ -479,15 +479,15 @@
             </nav>
 
             <!-- Kundalik Maslahat Kartochkasi (Sidebar Widget) -->
-            <div class="px-2.5 pb-2.5 shrink-0">
+            <div class="px-3 pb-3 pt-1 shrink-0">
                 <div
-                    class="p-3 rounded-2xl bg-gradient-to-br from-emerald-500/[0.11] via-purple-500/[0.08] to-white/[0.03] border border-emerald-400/20 text-[11px] text-purple-100/90 space-y-1.5 backdrop-blur-md shadow-inner">
+                    class="p-2.5 rounded-2xl bg-gradient-to-br from-emerald-500/[0.11] via-purple-500/[0.08] to-white/[0.03] border border-emerald-400/20 text-[11px] text-purple-100/90 space-y-1 backdrop-blur-md shadow-inner">
                     <div class="flex items-center gap-2 font-bold text-white text-[11px]">
                         <span class="w-5 h-5 rounded-md bg-amber-400/20 border border-amber-300/30 flex items-center justify-center text-[11px] shrink-0">💡</span>
                         <span>Kunlik Sog'lom Odat</span>
                     </div>
-                    <p class="leading-snug text-[10.5px] text-purple-200/80">
-                        Ovqatdan 30 minut oldin 1 stakan toza iliq suv ichish hazm jarayonini 20% ga yaxshilaydi.
+                    <p class="leading-snug text-[10px] text-purple-200/80">
+                        Ovqatdan 30 minut oldin 1 stakan iliq suv ichish hazmni 20% ga yaxshilaydi.
                     </p>
                 </div>
             </div>
